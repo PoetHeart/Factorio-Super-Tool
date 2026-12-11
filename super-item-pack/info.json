@@ -1,0 +1,10 @@
+{
+  "name": "super-item-pack",
+  "version": "1.2.0",
+  "title": "超级物品包 | Super Item Pack",
+  "author": "Super Item Pack",
+  "homepage": "https://github.com/PoetHeart/Factorio-Super-Tool",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1.25"],
+  "description": "瞬时制造、高速物流、双钻头喷矿、广域供电、直通木箱、三联激光浮游炮与配备随身仓的扩容盔甲。"
+}

@@ -1,0 +1,79 @@
+超级物品包 1.2.0 验证记录
+
+本机 Steam 版 Factorio 2.1.25，build 88022，Windows x64。
+所有运行使用独立场景、配置和存档。最后一次从本机启用的模组目录启动游戏。
+MIT 发布包 SHA-256  653CACDD3C0A9DC5ECF64484E966A233D97D6F0A6EB6A7E277728DF87BECE6D0
+已逐项核对 27 个发布文件。发布包另含 MIT 许可，并在 info.json 加入源码主页。其余 25 个文件与此前完成图形和双人测试的安装包逐字节一致。
+发布包在 Factorio 2.1.25 通过制造、物流、战斗采集、盔甲、运输中存读档，以及原始 1.0.0 和 1.1.0 存档升级复测。
+下方原图形与双人验收所用安装包 SHA-256  4584CEA6D065E14FCDB3F7E7E0FCE8C840012FAC19A9C0ADF184FBE7CE462185
+旧版 1.0.0、1.1.0 安装包均保留。
+
+本机实际启用目录
+   0.271 Loading mod super-item-pack 1.2.0 (data.lua)
+   1.587 Script @__level__/control.lua:115: SIP-QA 65x65 supply, 256 x 1000 slots, 90/s through three chests, four sides, underground, splitter and back pressure
+   2.323 Script @__level__/control.lua:188: SIP-QA three 120-point laser hits per volley, hold/release, combat priority, wood, rocks, ore, acid gate, full inventory, armor identity and cargo
+   2.324 Script @__level__/control.lua:189: SIP-QA PASS field equipment
+   2.325 Info RunTest.cpp:105: Test passed at tick 606
+
+直通木箱、木杆、浮游炮和盔甲
+   1.620 Script @__level__/control.lua:116: SIP-QA 65x65 supply, 256 x 1000 slots, 90/s through three chests, four sides, underground, splitter and back pressure
+   2.297 Script @__level__/control.lua:189: SIP-QA three 120-point laser hits per volley, hold/release, combat priority, wood, rocks, ore, acid gate, full inventory, armor identity and cargo
+   2.298 Script @__level__/control.lua:190: SIP-QA PASS field equipment
+   2.299 Info RunTest.cpp:105: Test passed at tick 606
+
+游戏模拟中的两名独立玩家交换盔甲并从遗体取回物品
+   6.407 Texture processor created (4096). GPU accelerated compression Supported: yes, Enabled: yes/yes. Test passed. YCoCgDXT PSNR: 35.83, BC3 PSNR: 33.82
+  12.870 Script @__sip-exchange-test__/control.lua:65: SIP-QA PASS two game players exchanged armor, collected into separate holds, recovered the same armor from a corpse
+
+图形客户端真实按键和原生随身仓界面
+   6.306 Texture processor created (4096). GPU accelerated compression Supported: yes, Enabled: yes/yes. Test passed. YCoCgDXT PSNR: 35.83, BC3 PSNR: 33.82
+  14.428 Script @__level__/control.lua:35: SIP-QA WINDOW READY
+  14.932 Script @__level__/control.lua:67: SIP-QA ARMOR WINDOW OPEN
+  14.998 Script @__level__/control.lua:71: SIP-QA ARMOR WINDOW CLOSED
+  15.096 Script @__level__/control.lua:74: SIP-QA PHYSICAL SPACE DOWN
+  16.660 Script @__level__/control.lua:91: SIP-QA PHYSICAL SPACE RELEASE REQUEST
+  16.676 Script @__level__/control.lua:96: SIP-QA PHYSICAL SPACE UP
+  17.081 Script @__level__/control.lua:103: SIP-QA PASS physical key press and release, no-ammo harvest and combat, native pocket UI and daylight frames
+
+从图形客户端保存的盔甲仓读档
+   0.694 Script @__level__/control.lua:57: SIP-QA PASS armor hold save reopened with original armor, two stacks of steel, and all collected ore
+   0.695 Info RunTest.cpp:105: Test passed at tick 158
+
+从原始 1.1.0 安装包升级至 1.2.0
+   0.945 Script @__level__/control.lua:38: SIP-QA PASS upgraded original 1.1.0 archive: old pole supplies its new corner, existing routes, cargo, turret range and ammo, machines and new recipes
+   0.946 Info RunTest.cpp:105: Test passed at tick 222
+
+早期制造、运输与发电功能回归
+   1.162 Script @__level__/control.lua:8: SIP-QA one-tick gear, processing unit, iron and steel confirmed
+   1.221 Script @__level__/control.lua:8: SIP-QA no power, no ingredients and blocked outputs verified
+   1.288 Script @__level__/control.lua:8: SIP-QA hauler unlocked by Logistics; all four original units hand-crafted
+   1.503 Script @__level__/control.lua:8: SIP-QA deliveries 50,50,20; source empty
+   1.554 Script @__level__/control.lua:8: SIP-QA two coal 8000000 J; peak 1000000 W; depleted and stopped
+   1.770 Script @__level__/control.lua:8: SIP-QA full chest accepted 3, retained and recovered 47 after removing source
+   1.832 Script @__level__/control.lua:8: SIP-QA mining returned carried item with ammo metadata
+   1.832 Script @__level__/control.lua:8: SIP-QA quarter load and idle preserve coal
+   1.837 Script @__level__/control.lua:8: SIP-QA PASS fresh
+   1.837 Info RunTest.cpp:105: Test passed at tick 816
+
+1.1.0 新增设备回归
+   1.350 Script @__level__/control.lua:10: SIP-QA footprints; 10 poles/wood and 64/65 spacing; 90 items/s across a belt; 12-tile underground pair
+   1.483 Script @__level__/control.lua:10: SIP-QA four real 2x2 drill orientations; each sprayed 18 ore to exactly nine cells; belt and chest feed
+   2.622 Script @__level__/control.lua:10: SIP-QA 16-item arm and partial hand; turret 6/18/120, native and researched shot damage/cadence, wire, partial ammo, GUI and blueprint
+   2.622 Script @__level__/control.lua:10: SIP-QA 9x9 resources, 2x2 pipe-fed uranium, water and wall exclusion, full belt back-pressure, rotating and dismantling in flight
+   2.623 Script @__level__/control.lua:10: SIP-QA PASS expansion
+   2.623 Info RunTest.cpp:105: Test passed at tick 731
+
+从原始 1.0.0 安装包直接升级至 1.2.0
+   0.680 Script @__level__/control.lua:42: SIP-QA real save reopened in mid-flight at tick 16
+   1.344 Script @__level__/control.lua:56: SIP-QA upgraded original 1.0.0 ZIP save to 1.2.0; both force unlock states, prior machines and cargo preserved
+   1.346 Script @__level__/control.lua:57: SIP-QA PASS reload 50,50,20 from the saved route
+   1.349 Info RunTest.cpp:105: Test passed at tick 508
+
+喷矿途中存读档
+   0.613 Script @__level__/control.lua:50: SIP-QA reopened spray checkpoint with 8 mined ore not yet on ground
+   1.250 Script @__level__/control.lua:59: SIP-QA PASS drill reload all 224 ore recovered; range and partially used magazine preserved
+   1.250 Info RunTest.cpp:105: Test passed at tick 496
+
+游戏内预览
+浮游炮预览由 35 帧游戏原始截图生成。验收时有 34 次帧间变化。
+SIP-QA PASS graphics: rendered three daylight frames; 1246 changing drill pixels in the measured area.
